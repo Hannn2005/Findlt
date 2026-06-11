@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+*{
+    box-sizing: border-box;
+}
+
+
+:root{
+    --white: #ffffff;
+    --primary--dark: #006080 ;
+    --primary--light: #0099cc;
+    --secondary--dark: #084d51;
+    --secondary--light: #57b8bd:
+
+}
+
+body {
+  font-family: 'Geist One', sans-serif;
+}
+

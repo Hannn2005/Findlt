@@ -1,0 +1,57 @@
+.input__field {
+    box-shadow: 1px 2px 10px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    padding-left: 5px;
+    height: 40px;
+    padding: 0.5rem;
+    font-size: 1rem;
+    width: 100%;
+}
+
+.login__button,
+.send__otp__button {
+    box-shadow: 1px 2px 10px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    width: 100%;
+    padding: 5px 5px;
+    border: 1px solid transparent;
+    background-color: var(--primary--light);
+    color: white;
+    transition: 150ms ease-in-out;
+    font-size: 1rem;
+}
+
+.login__button:hover,
+.send__otp__button:hover {
+    background-color: transparent;
+    border-color: var(--primary--light);
+    color: var(--primary--light);
+}
+
+.side {
+    background: url("../assets/aside.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    filter: blur(2px);
+}
+
+.shade {
+    background-color: rgba(0, 0, 0, 0.2);
+    min-height: 100vh;
+}
+
+.send__otp__button {
+    height: 100%;
+    width: 20%;
+    align-self: flex-end;
+    white-space: nowrap;
+    min-width: 72px;
+}
+
+/* Hide side image on small screens */
+@media (max-width: 768px) {
+    .side {
+        display: none;
+    }
+}

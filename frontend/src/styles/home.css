@@ -1,0 +1,85 @@
+.wrapper {
+    min-height: 100vh;
+    background-image: url("../assets/hero.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.bg {
+    min-height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.search {
+    background-color: white;
+    border: none;
+    border-radius: 20px;
+    height: 50px;
+    width: min(300px, 90vw);
+    padding-left: 10px;
+    font-size: 1.2rem;
+}
+
+.head {
+    background-color: var(--secondary--dark);
+    padding: 0.5rem;
+    border-radius: 10px;
+}
+
+.sub {
+    font-weight: bolder;
+}
+
+.report {
+    border: 2px solid transparent;
+    background-color: var(--secondary--dark);
+    color: white;
+    padding: 1rem;
+    font-size: 1.2rem;
+    border-radius: 100px;
+    transition: 300ms ease-in-out;
+}
+
+.report:hover {
+    background-color: transparent;
+    border-color: var(--secondary--dark);
+}
+
+.typewriter {
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 2px solid;
+    animation:
+        type 5s steps(66) forwards,
+        blink .7s step-end infinite;
+}
+
+@keyframes type {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+@keyframes blink {
+    50% { border-color: transparent; }
+}
+
+
+@media (max-width: 768px) {
+    .typewriter {
+        white-space: normal;
+        border-right: none;
+        animation: none;
+        font-size: 1.1rem;
+        text-align: center;
+    }
+
+    .report{
+        font-size: 0.8rem;
+        padding: 0.5rem;
+    }
+
+    .search{
+        height: 40px;
+    }
+}
